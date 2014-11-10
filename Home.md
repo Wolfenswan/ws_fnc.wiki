@@ -1,1 +1,1 @@
-This wiki serves as a supplement to the in-file documentation of the function library.
+These functions were (and are) written to make mission-making more straightforward and less repetitive for myself. I aim to avoid overly complex or perfomance-hungry solutions to ensure both ease-of-use for less experienced mission-makers and compatibility with a MP environment.
