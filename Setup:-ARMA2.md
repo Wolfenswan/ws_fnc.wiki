@@ -2,6 +2,7 @@
 
 1. Copy the ws_fnc/ folder to your mission-root folder.
 2. In the editor, place any kind of game logic and add this to it's init:
+
 `[] call compile preProcessFile "ws_fnc\ws_fnc_init.sqf"`
 
 ## On compatibility
