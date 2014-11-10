@@ -11,10 +11,7 @@ Open your description.ext in a text-editor and check if the line _cfgFunctions_ 
 **cfgFunctions not present**
 
 Paste the following to the very end of your description.ext:  
-`class CfgFunctions
-{
-/#include "ws_fnc\config.hpp"
-};`
+`class CfgFunctions {#include "ws_fnc\config.hpp"};`
 
 **cfgFunctions present**
 
