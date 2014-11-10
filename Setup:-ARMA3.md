@@ -16,12 +16,12 @@ Paste the following to the very end of your description.ext:
 \#include "ws_fnc\config.hpp"
 };`
 
-**cfgFunctions present
+**cfgFunctions present**
 
 Paste the following righter under the first _{_ but before any other _class_:
 `#include "ws_fnc\config.hpp"`
 
-**Example: F3
+**Example: F3**
 
 If you are using F3, your cfgFunctions section would look like this:
 
