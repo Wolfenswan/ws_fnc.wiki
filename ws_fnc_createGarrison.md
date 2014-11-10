@@ -37,7 +37,7 @@ ws_var_garrisonEast = ["O_Soldier_lite_F","O_Soldier_F"];
 ws_var_garrisonIndp = ["I_Soldier_lite_F","I_Soldier_F"];
 ```
 
-If for example you wanted to change the classes for the side _west_ to be FIA you would modify the line as such:
+If for example you wanted to change the classes for the side _west_ to be FIA you would modify the line as such:  
 `ws_var_garrisonWest = ["B_G_Soldier_lite_F","B_G_Soldier_F"];`
 
 **Default threshold**  
