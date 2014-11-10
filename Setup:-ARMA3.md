@@ -13,7 +13,7 @@ Open your description.ext in a text-editor and check if the line _cfgFunctions_ 
 Paste the following to the very end of your description.ext:
 `class CfgFunctions
 {
-#include "ws_fnc\config.hpp"
+\#include "ws_fnc\config.hpp"
 };`
 
 ### cfgFunctions present
@@ -27,7 +27,7 @@ If you are using F3, your cfgFunctions section would look like this:
 
 `    class CfgFunctions
     { 
-       #include "ws_fnc\config.hpp"
+       \#include "ws_fnc\config.hpp"
        class F
        {
           //All F3 relevant functions
