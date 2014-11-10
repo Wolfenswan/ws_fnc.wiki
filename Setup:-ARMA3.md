@@ -21,15 +21,10 @@ Paste the following righter under the first _{_ but before any other _class_:
 **Example: F3**
 
 If you are using F3, your cfgFunctions section would look like this:  
-`class CfgFunctions
-    { 
-       \#include "ws_fnc\config.hpp"
-       class F
+`class CfgFunctions     {        \#include "ws_fnc\config.hpp"        class F
        {
           //All F3 relevant functions
        };
-
-      
     };`
 
 ## Troubleshooting
