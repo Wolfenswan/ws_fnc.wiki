@@ -24,6 +24,7 @@ If you are using F3, your cfgFunctions section would look like this:
 `class CfgFunctions {#include "ws_fnc\config.hpp"  
 class F  
        {  
+
           //All F3 relevant functions  
        };  
     };`
