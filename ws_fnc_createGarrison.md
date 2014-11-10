@@ -21,8 +21,8 @@ The createGarrison function populates buildings in the given radius with units o
 
 The default values for parameters 5 & 6 are defined in the script-file. To modify those open _fn_createGarrison.sqf_ in a text-editor.
 
-**Default classes**
-To change the default classes placed by createGarrison modify the lines 37 to 41:  
+**Default classes**  
+To change the default classes placed by createGarrison modify these lines:  
 ```
 // Default classes (Arma 3)
 // BLUFOR
@@ -35,3 +35,7 @@ ws_var_garrisonIndp = ["I_Soldier_lite_F","I_Soldier_F"];
 
 If for example you wanted to change the classes for the side _west_ to be FIA you would modify the line as such:
 `ws_var_garrisonWest = ["B_G_Soldier_lite_F","B_G_Soldier_F"];`
+
+**Default threshold**  
+By default only up to 80% of a buildings possible positions will be filled by the function. To in- or decrease this value modify this line, modifying the value as needed:  
+`_threshold = 0.8;`
