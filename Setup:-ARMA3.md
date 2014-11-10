@@ -10,7 +10,7 @@ Open your description.ext in a text-editor and check if the line _cfgFunctions_ 
 
 **cfgFunctions not present**
 
-Paste the following to the very end of your description.ext:
+Paste the following to the very end of your description.ext:  
 `class CfgFunctions
 {
 \#include "ws_fnc\config.hpp"
@@ -18,13 +18,12 @@ Paste the following to the very end of your description.ext:
 
 **cfgFunctions present**
 
-Paste the following righter under the first _{_ but before any other _class_:
+Paste the following righter under the first _{_ but before any other _class_:  
 `#include "ws_fnc\config.hpp"`
 
 **Example: F3**
 
-If you are using F3, your cfgFunctions section would look like this:
-
+If you are using F3, your cfgFunctions section would look like this:  
 `class CfgFunctions
     { 
        \#include "ws_fnc\config.hpp"
