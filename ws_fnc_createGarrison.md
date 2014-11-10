@@ -2,7 +2,7 @@ The createGarrison function populates buildings in the given radius with units o
 
 ### Calling the function
 
-**Minimal**
+**Minimal**  
 [center,radius,side] call ws_fnc_createGarrison
 **Full**
 [center,radius,side,number,number,array] call ws_fnc_createGarrison
