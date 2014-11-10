@@ -25,7 +25,7 @@ Paste the following righter under the first _{_ but before any other _class_:
 
 If you are using F3, your cfgFunctions section would look like this:
 
-`    class CfgFunctions
+`class CfgFunctions
     { 
        \#include "ws_fnc\config.hpp"
        class F
