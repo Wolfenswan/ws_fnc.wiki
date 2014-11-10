@@ -1,14 +1,14 @@
 Copy the ws_fnc/ folder to your mission's root directory. The follow step depends on whether you already have a _description.ext_ in your mission's root folder or not.
 
-## No description.ext
+### No description.ext
 
 Simply copy the description.ext from the ws_fnc/ folder to your mission's root directory.
 
-## Existing description.ext
+### Existing description.ext
 
 Open your description.ext in a text-editor and check if the line _cfgFunctions_ already exists.
 
-### cfgFunctions not present
+**cfgFunctions not present**
 
 Paste the following to the very end of your description.ext:
 `class CfgFunctions
@@ -16,12 +16,12 @@ Paste the following to the very end of your description.ext:
 \#include "ws_fnc\config.hpp"
 };`
 
-### cfgFunctions present
+**cfgFunctions present
 
 Paste the following righter under the first _{_ but before any other _class_:
 `#include "ws_fnc\config.hpp"`
 
-### Example: F3
+**Example: F3
 
 If you are using F3, your cfgFunctions section would look like this:
 
