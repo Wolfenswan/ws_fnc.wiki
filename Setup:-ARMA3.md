@@ -28,6 +28,7 @@ If you are using F3, your cfgFunctions section would look like this:
 `{  `
 
 `//All F3 relevant functions  
+
 };`
 
 `};`
