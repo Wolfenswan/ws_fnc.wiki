@@ -1,4 +1,4 @@
-The createGarrison function populates buildings in the given radius with units of the chosen side. With vanilla AI The units will be mostly stay on their given position but turn to engage known enemies.
+The createGarrison function populates buildings in the given radius with units of the chosen side. With vanilla AI The units will mostly stay on their given position but turn to engage known enemies.
 
 ### Calling the function
 
