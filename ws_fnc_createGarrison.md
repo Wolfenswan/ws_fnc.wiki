@@ -1,4 +1,5 @@
-The createGarrison function populates buildings in the given radius with units of the chosen side. With vanilla AI The units will mostly stay on their given position but turn to engage known enemies.
+The createGarrison function populates buildings in the given radius with units of the chosen side. All units will belong to the same group (for perfomance reasons) but engage individually. With vanilla AI The units will mostly stay on their given position but turn to engage known enemies.
+
 
 ### Calling the function
 
@@ -16,6 +17,9 @@ The createGarrison function populates buildings in the given radius with units o
 5. threshold of building positions that can be occupied in the buildings in the area | OPTIONAL - number between 1 (=100%) and 0, default is set below  
 6. Array of classes to spawn                         | OPTIONAL - array of strings  
 ```
+
+**Return value**  
+The function returns an array of all units created.
 
 ### Modifying default values
 
@@ -39,3 +43,10 @@ If for example you wanted to change the classes for the side _west_ to be FIA yo
 **Default threshold**  
 By default only up to 80% of a buildings possible positions will be filled by the function. To in- or decrease this value modify this line, modifying the value as needed:  
 `_threshold = 0.8;`
+
+
+### Examples
+`["mkrOutpost",50,resistance] call ws_fnc_createGarrison;`  
+This will create units in buildings 50m around the marker named "mkrOutpost". The number of units will the the number of buildings in the radius divided by 2. The classes of the units will be taken from the default array (by default light riflemen).  
+`[UnitNATO_General,150,west,50,0.7,["B_Soldier_AR","B_Soldier_GL"]] call ws_fnc_createGarrison;`  
+Place 50 NATO soldiers in buildings in a 150m radius around the Object (unit) named UnitNATO_General. All of them will be either AT or Grenadier. Only fill the buildings to 70% percent.
