@@ -9,3 +9,4 @@ These functions were (and are) written to make mission-making more straightforwa
 
 **AI**
 * [createGarrison](https://github.com/Wolfenswan/ws_fnc/wiki/ws_fnc_createGarrison)
+* [taskConvoy](https://github.com/Wolfenswan/ws_fnc/wiki/ws_fnc_taskConvoy)
