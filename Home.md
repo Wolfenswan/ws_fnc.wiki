@@ -12,4 +12,4 @@ These functions were (and are) written to make mission-making more straightforwa
 * [taskConvoy](https://github.com/Wolfenswan/ws_fnc/wiki/ws_fnc_taskConvoy)
 
 **tools**
-* [loadVehicle](https://github.com/Wolfenswan/ws_fnc/wiki/ws_fnc_loadVehicle)`
+* [loadVehicle](https://github.com/Wolfenswan/ws_fnc/wiki/ws_fnc_loadVehicle)
