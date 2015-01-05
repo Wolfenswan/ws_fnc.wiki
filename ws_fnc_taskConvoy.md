@@ -8,9 +8,9 @@ The vehicles should have generous spacing between them. The more markers you pla
 Give the first vehicle a move waypoint a few m away and put this in it's _on activation_ field:
 
 **Minimal:**  
-[leadingVehicle,"firstMarker"] spawn ws_fnc_taskConvoy  
+[leadingVehicleName,"firstMarker"] spawn ws_fnc_taskConvoy  
 **Full:**  
-[leadingVehicle,"firstMarker",speedLimit] spawn ws_fnc_taskConvoy  
+[leadingVehicleName,"firstMarker",speedLimit] spawn ws_fnc_taskConvoy  
 
 **PARAMETERS**
 ```
