@@ -3,7 +3,9 @@ The taskConvoy function provides a way to keep AI convoys reliably en route and 
 ### Usage  
 Place an un-grouped selection of vehicles. All trailing vehicles should share the name of the leading vehicle followed by _n, where n is an incrementing number (e.g.: veh, veh_1, veh_2).  
 Place markers indicating the convoy route, ideally on roads. All markers should share the name of the first marker followed by _n, where n is an incrementing number (e.g.: mkr, mkr_1, mkr_2).  
-The vehicles should have generous spacing between them. The more markers you place the better.  
+The vehicles should have generous spacing between them. The more markers you place the better.
+
+Give the first vehicle a move waypoint a few m away and put this in it's on _activation_ field:
 
 **Minimal:**  
 [leadingVehicle,"firstMarker"] spawn ws_fnc_taskConvoy  
