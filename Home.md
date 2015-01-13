@@ -1,5 +1,7 @@
 These functions were (and are) written to make mission-making more straightforward and less repetitive for myself. I aim to avoid overly complex or perfomance-hungry solutions to ensure both ease-of-use for less experienced mission-makers and compatibility with a MP environment.
 
+**This WIKI is WIP and does not document all functions**
+
 ### Installation
 
 * [ARMA2: CO](https://github.com/Wolfenswan/ws_fnc/wiki/Setup:-ARMA2)
