@@ -1,5 +1,7 @@
 The createGarrison function populates buildings in the given radius with units of the chosen side. All units will belong to the same group (for perfomance reasons) but engage individually. With vanilla AI The units will mostly stay on their given position but turn to engage known enemies.
 
+A more in-depth usage guide can be found [here](http://www.folkarps.com/forum/viewtopic.php?f=48&t=1224&p=8310#p8310).
+
 
 ### Calling the function
 
