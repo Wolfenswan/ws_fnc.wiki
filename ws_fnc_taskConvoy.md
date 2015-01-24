@@ -18,5 +18,5 @@ The vehicles should have a good spacing (8-15m in-game) between them. The more m
 ```
 
 ### EXAMPLE
-`[cv,"cvwp"] spawn ws_fnc_taskConvoy`  
+`[cv,"cvwp"] spawn ws_fnc_taskConvoy`
 All vehicles sharing the cv-name (cv,cv_1,cv_2...) would follow the route indicated by the markers sharing the "cvwp"-name ("cvwp","cvwp_1","cvwp_2"...)
