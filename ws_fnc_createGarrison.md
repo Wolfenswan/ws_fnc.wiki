@@ -32,16 +32,42 @@ The default values for parameters 5 & 6 are defined in the script-file. To modif
 To change the default classes placed by createGarrison modify these lines:  
 ```
 // Default classes (Arma 3)
-// BLUFOR
-ws_var_garrisonWest = ["B_Soldier_lite_F","B_Soldier_F"];
-// OPFOR
-ws_var_garrisonEast = ["O_Soldier_lite_F","O_Soldier_F"];
-// INDEPENDENT
-ws_var_garrisonIndp = ["I_Soldier_lite_F","I_Soldier_F"];
+// NATO
+_garrisonNATO = ["B_Soldier_lite_F","B_Soldier_F"];
+// CSAT
+_garrisonCSAT = ["O_Soldier_lite_F","O_Soldier_F"];
+// AAF
+_garrisonAAF = ["I_Soldier_lite_F","I_Soldier_F"];
+// FIA
+_garrisonFIA = ["B_G_Soldier_lite_F","B_G_Soldier_F"];
+// CIVILIAN
+_garrisonCIV = [""];
 ```
 
-If for example you wanted to change the classes for the side _west_ to be FIA you would modify the line as such:  
-`ws_var_garrisonWest = ["B_G_Soldier_lite_F","B_G_Soldier_F"];`
+If for example you wanted to change the classes for the nato faction to be FIA you would modify the line as such:  
+`_garrisonNATO = ["B_Soldier_AR_F","B_Soldier_RAT_F"];`
+
+To modify which faction is spawned for which side by default modify this this section:
+```
+// If default classes are being used, select the corresponding array
+if (count _classes == 0) then {
+ switch (_side) do {
+  case west: {_classes = _garrisonNATO};
+  case blufor: {_classes = _garrisonNATO};
+  case east: {_classes = _garrisonCSAT};
+  case opfor: {_classes = _garrisonCSAT};
+  case resistance: {_classes = _garrisonAAF};
+  case independent: {_classes = _garrisonAAF};
+  case civilian: {_classes = _garrisonCIV};
+ };
+};
+```
+
+For example, to spawn FIA for the side west, you would change these values:
+```
+ case west: {_classes = _garrisonFIA};
+ case blufor: {_classes = _garrisonFIA};
+```
 
 **Default threshold**  
 By default only up to 80% of a buildings possible positions will be filled by the function. To in- or decrease this value modify this line, modifying the value as needed:  
