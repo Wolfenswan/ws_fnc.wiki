@@ -14,4 +14,5 @@ Place a group of AI units and a trigger with a radius to indicate your killzone.
 1. The ambush group | MANDATORY
 2. The killzone | MANDATORY - needs to be a trigger with activation set to "convoy side - present"
 3. The radius in which to find a spot overlooking the ambush site | OPTIONAL (default: 350)
-4. The minimal distance the overwatch has to be from the ambush location | OPTIONAL (default: 100)```
+4. The minimal distance the overwatch has to be from the ambush location | OPTIONAL (default: 100)
+```
