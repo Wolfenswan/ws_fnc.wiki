@@ -6,7 +6,7 @@
 
 3. The functions will be compiled when the mission is initialized.
 
-## compatibility
+## Compatibility
 
 The [master-A2 branch](https://github.com/Wolfenswan/ws_fnc/tree/master-A2) is the last branch of offer full compatibility with ArmA2:CO. Most of the newer functions will not work in ARMA2.
 
